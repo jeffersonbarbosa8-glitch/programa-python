@@ -1,6 +1,6 @@
 # ============================================================
-# Nombre del estudiante: [Tu Nombre Completo]
-# Grupo: [Tu Grupo]
+# Nombre del estudiante: Jeferson Barbosa Artunduaga
+# Grupo: 213022A_2202
 # Programa: Ingeniería de Sistemas
 # Curso: Fundamentos de Programación - Código 213022
 # Fase 5 - Evaluación Final POA
